@@ -1,0 +1,23 @@
+{
+    "name": "agent-native-studio",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "start": "concurrently --names \"server,ui\" --prefix-colors \"cyan,magenta\" \"node server/generate-aom-server.js\" \"npm run dev --prefix ui\"",
+        "server": "node server/generate-aom-server.js",
+        "ui": "npm run dev --prefix ui",
+        "install-all": "npm install && npm install --prefix ui"
+    },
+    "dependencies": {
+        "@babel/parser": "^7.22.11",
+        "@babel/traverse": "^7.22.5",
+        "archiver": "^5.3.1",
+        "concurrently": "^9.2.1",
+        "cors": "^2.8.6",
+        "express": "^4.18.2",
+        "fs-extra": "^11.1.1",
+        "glob": "^10.2.7",
+        "multer": "^1.4.5-lts.1",
+        "unzipper": "^0.10.11"
+    }
+}
